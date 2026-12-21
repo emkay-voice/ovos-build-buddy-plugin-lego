@@ -10,13 +10,13 @@ Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 ## How it works
 
 - **Find a set** by number ("10266") or name ("the Apollo lander"), using the
-  set list from [Rebrickable](https://rebrickable.com) – the same data as
-  [ovos-skill-brick-finder](https://github.com/emkay-voice/ovos-skill-brick-finder).
+  set list from [bricks-data](https://github.com/emkay-voice/bricks-data)
+  (Rebrickable) – the same data as [Bricks](https://github.com/emkay-voice/ovos-skill-bricks).
 - **The instructions** are LEGO's own free PDFs from
   lego.com/service/buildinginstructions. A big set comes in several booklets,
   and the plugin hands them over in order. There is no official API, so the
   plugin reads LEGO's page for the set.
-- **The parts list** comes from Rebrickable's set inventory.
+- **The parts list** comes from the set's file in bricks-data.
 
 LEGO's PDFs are large (up to 40 MB or more) and LEGO's site doesn't let a browser
 fetch them for another page. In Emkay the plugin therefore fetches them through
